@@ -1,0 +1,6 @@
+pydantic-ai>=1.73.0
+openai>=2.30.0
+colorama>=0.4.6
+devtools>=0.12.2
+python-dotenv>=1.2.2
+nest-asyncio>=1.6.0

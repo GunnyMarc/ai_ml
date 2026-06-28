@@ -1,0 +1,5 @@
+openai>=2.30.0
+python-dotenv>=1.2.2
+ollama>=0.6.1
+pydantic-ai>=1.73.0
+colorama>=0.4.6

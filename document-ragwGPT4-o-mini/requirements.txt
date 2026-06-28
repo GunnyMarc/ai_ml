@@ -1,0 +1,13 @@
+python-dotenv>=1.2.2
+langchain>=1.2.13
+langchain-community>=0.4.1
+langchain-core>=1.2.23
+pypdf>=6.9.2
+pdfminer.six>=20221105
+sentence-transformers>=5.3.0
+watchdog>=6.0.0
+faiss-cpu>=1.13.2
+humanize>=4.9.0
+requests>=2.33.0
+streamlit>=1.55.0
+openai>=2.30.0

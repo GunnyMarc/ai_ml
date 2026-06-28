@@ -1,0 +1,11 @@
+langchain>=1.2.13
+langchain-community>=0.4.1
+langchain-experimental>=0.4.1
+langchain-openai>=1.1.12
+python-dotenv>=1.2.2
+
+# DuckDuckGo
+duckduckgo-search>=7.0.0
+
+# Yahoo Finance
+yfinance>=0.2.36

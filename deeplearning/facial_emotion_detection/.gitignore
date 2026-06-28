@@ -1,0 +1,13 @@
+AGENTS.md
+.claude/
+blog/
+capstone/
+CLAUDE.md
+*.keras
+.DS_Store
+._.DS_Store
+._firebase-debug.log
+.idea/
+._.idea
+notebook/.ipynb_checkpoints/
+docs/

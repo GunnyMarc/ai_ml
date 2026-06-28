@@ -1,0 +1,26 @@
+streamlit>=1.55.0
+streamlit-option-menu
+pandas>=3.0.1
+numpy>=2.4.4
+matplotlib>=3.10.0
+seaborn>=0.13.0
+plotly>=6.0.0
+pypdf>=6.9.2
+python-dotenv>=1.2.2
+watchdog>=6.0.0
+openai>=2.30.0
+tiktoken>=0.12.0
+scikit-learn>=1.8.0
+
+pypandoc
+markdown>=3.7.0
+pdfkit
+
+### Not Needed now
+# langchain
+# faiss-cpu
+# huggingface_hub
+# langchain_community
+# sentence_transformers
+
+## Usage:  python -m pip install -r  requirements.txt
